@@ -11,6 +11,7 @@ body {
 
 
 .container{
+    margin-top: 10px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -29,10 +30,8 @@ body {
     line-height: 38px;
     letter-spacing: -3%;
     text-align: center;
-    padding-top: 33px;
-    padding-bottom: 30px;
-
-   
+    padding-top: 20px;
+    padding-bottom: 15px;
     color: #FFFFFF;
 
 }
@@ -51,14 +50,12 @@ body {
 #input-value{
     width: 117px;
     height: 83px;
-    top: 131px;
-    left: 171px;
     opacity: 1;
 
 
 
     font-family: Inter;
-    font-weight: 800px;
+    font-weight: 800;
     font-style: Extra Bold;
     font-size: 58px;
     line-height: 24.39px;
@@ -86,7 +83,7 @@ body {
 
 
 .btn{
-    margin-top:  27px; 
+    margin-top:  20px; 
     width: 117px;
     height: 42px;
     border-radius: 5px ;
@@ -97,7 +94,7 @@ body {
 
 
     font-family: Inter;
-    font-weight: 500px;
+    font-weight: 500;
     font-size: 16px;
     line-height: 24px;
     letter-spacing: 0%;
@@ -121,21 +118,18 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 24px;
+    gap: 15px;
+    margin-bottom: 10px;
 }
 
 
 .unit{ 
     width: 500px;
-    height: 108.57313537597656px;
+    height: auto;
     border-radius: 4.68px;
     background: #FFFFFF;
-
-
-
-
-padding-bottom: 30px;
-    padding-top: 30px;
+    padding-bottom: 20px;
+    padding-top: 20px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -143,7 +137,7 @@ padding-bottom: 30px;
 
     box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.05);
 }
-}
+
 
 
 h2{
