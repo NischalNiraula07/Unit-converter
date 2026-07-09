@@ -1,0 +1,161 @@
+body {
+    margin: 0;
+    background: #1C1C1C;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    width: 550px;
+    height: 285px;
+    background: #6943FF;
+    padding-bottom: 34px;
+}
+.main-header{
+    font-family: Inter;
+    font-weight: 800px;
+    font-style: Extra Bold;
+    font-size: 28px;
+    line-height: 38px;
+    letter-spacing: -3%;
+    text-align: center;
+    padding-top: 33px;
+    padding-bottom: 30px;
+
+   
+    color: #FFFFFF;
+
+}
+
+.box{
+  
+    width: 117px;
+    height: 83px;
+    border-radius: 5px;
+
+    border: 2px solid #B295FF;
+    
+
+}
+
+#input-value{
+    width: 117px;
+    height: 83px;
+    top: 131px;
+    left: 171px;
+    opacity: 1;
+
+
+
+    font-family: Inter;
+    font-weight: 800px;
+    font-style: Extra Bold;
+    font-size: 58px;
+    line-height: 24.39px;
+    letter-spacing: 0%;
+    text-align: center;
+    color:#FFFFFF;
+    background-color: transparent;
+    border: none;
+
+}
+
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0.1; }
+    100% { opacity: 1; }
+}
+#input-value::placeholder{
+    color: #FFFFFF;
+    padding-left: -10px;
+    animation: blink 1s infinite;
+}
+
+
+
+
+.btn{
+    margin-top:  27px; 
+    width: 117px;
+    height: 42px;
+    border-radius: 5px ;
+    border: 1px solid white;
+    background: #FFFFFF;
+
+    box-shadow: 0px 1px 2px 0px #0000000D;
+
+
+    font-family: Inter;
+    font-weight: 500px;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #3D3D3D;
+}
+
+
+
+
+
+
+.second-container{
+    width: 550px;
+    height: 450px;
+    background: #F4F4F4;
+    /* margin-top: -20px; */
+}
+
+
+.unit{
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+
+h2{
+    font-family: Inter;
+    font-weight: 600px;
+    font-style:semi-bold;
+    font-size: 20px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+
+    color: #5A537B;
+}
+
+
+p{
+    font-family: Inter;
+    font-weight: 400px  ;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+    
+    color: #353535;
+
+
+}
+
+#length-result, #volume-result, #mass-result {
+    margin: 0;
+    padding: 10px 0; 
+    font-size: 14px;
+    color: #6B7280; 
+}
