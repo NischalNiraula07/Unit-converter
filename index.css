@@ -75,6 +75,7 @@ body {
     50% { opacity: 0.1; }
     100% { opacity: 1; }
 }
+
 #input-value::placeholder{
     color: #FFFFFF;
     padding-left: -10px;
@@ -110,20 +111,38 @@ body {
 
 .second-container{
     width: 550px;
-    height: 450px;
+    height: auto;
     background: #F4F4F4;
-    /* margin-top: -20px; */
+   
+   
+
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
 }
 
 
-.unit{
+.unit{ 
+    width: 500px;
+    height: 108.57313537597656px;
+    border-radius: 4.68px;
+    background: #FFFFFF;
+
+
+
+
+padding-bottom: 30px;
     padding-top: 30px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
 
-
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.05);
+}
 }
 
 
